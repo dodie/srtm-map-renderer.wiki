@@ -1,0 +1,1 @@
+- Generate sample images in a PR. Depends on [#4](https://github.com/dodie/hgt-map-renderer/issues/4).
