@@ -1,1 +1,0 @@
-- Generate images on PRs. Depends on the licensing of the HGT data.
